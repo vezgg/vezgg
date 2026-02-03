@@ -1,4 +1,3 @@
-## 🌱 Currently learning:
-HTML & Python
+kaju
 
-📌 This profile will be updated as I learn and grow.
+turkish
